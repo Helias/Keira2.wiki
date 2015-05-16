@@ -5,9 +5,9 @@ Not yet implemented.
 
 ### Creature
 **Implemented**:
-- search
-- creature template
-- SQL script generation.
+- Search
+- Creature Template tab
+- SQL script generation
 
 **TODO**:
 - implement all other tabs
