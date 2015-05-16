@@ -2,6 +2,8 @@
 
 We currently plan to implement all "Creature" featuers, then start to implement other views.
 
+Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to understand how the project is structured.
+
 ### Creature
 **Implemented**:
 - Search
