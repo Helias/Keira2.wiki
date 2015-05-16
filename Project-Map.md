@@ -9,6 +9,8 @@ Keira2 is built using:
 - [angular-tablesort](http://mattiash.github.io/angular-tablesort/) as AngularJS module
 - [Squel](https://hiddentao.github.io/squel/) as JavaScript library to build SQL queries
 
+Keira2 retrieves all datas using the [TrinityCore RESTful JSON API](https://github.com/ShinDarth/TC-JSON-API).
+
 ## Main Views
 
 There are 9 main **Views**:
