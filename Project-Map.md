@@ -11,7 +11,7 @@ Keira2 is built using:
 
 ## Main Views
 
-There are 9 main Views:
+There are 9 main **Views**:
 - Quest
 - Creature
 - Game Object
@@ -21,6 +21,10 @@ There are 9 main Views:
 - Other
 - Character
 - SQL
+
+Each **View** has its separate **Controller**, partial HTML files and contains a set of **Tabs**.
+
+Tabs are handled as [ui-bootstrap directives](https://angular-ui.github.io/bootstrap/#/tabs)
 
 ## File Structure
 
