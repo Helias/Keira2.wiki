@@ -24,7 +24,7 @@ There are 9 main **Views**:
 
 Each **View** has its separate **Controller**, partial HTML files and contains a set of **Tabs**.
 
-Tabs are handled as [ui-bootstrap directives](https://angular-ui.github.io/bootstrap/#/tabs)
+Tabs are handled as [ui-bootstrap directives](https://angular-ui.github.io/bootstrap/#/tabs).
 
 ## File Structure
 
