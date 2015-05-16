@@ -14,7 +14,7 @@ Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to un
 - SQL script generation
 
 **TODO**:
-- implement all other tabs
+- implement all missing tabs
 - improve graphics
 
 ### Quest
