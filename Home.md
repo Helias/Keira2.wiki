@@ -1,7 +1,6 @@
 ## Development status
 
-### Quest
-Not yet implemented.
+We currently plan to implement all "Creature" featuers, then start to implement other views.
 
 ### Creature
 **Implemented**:
@@ -12,6 +11,9 @@ Not yet implemented.
 **TODO**:
 - implement all other tabs
 - improve graphics
+
+### Quest
+Not yet implemented.
 
 ### Gameobject
 Not yet implemented.
