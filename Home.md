@@ -11,11 +11,13 @@ Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to un
 - Creature Equip Template tab
 - Creature Template Addon tab
 - Creature On Kill Reputation tab
-- SQL script generation
+- SQL UPDATE script generation
+- SQL FULL DELETE/INSERT generation
 
 **TODO**:
 - implement all missing tabs
 - improve graphics
+- SQL DIFF DELETE/INSERT generation
 
 ### Quest
 Not yet implemented.
