@@ -47,6 +47,8 @@ Contains Keira2 core, all Controllers are placed here.
 
 There is one Controller into a separated file for each View.
 
+Modal controllers and query functions have their separate file too.
+
 ### ./js/libs/
 All Angular modules and libraries.
 
