@@ -4,6 +4,12 @@ We currently plan to implement all "Creature" featuers, then start to implement 
 
 Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to understand how the project is structured.
 
+### Global
+**Implemented**:
+- SQL UPDATE script generation
+- SQL FULL DELETE/INSERT generation
+- SQL DIFF DELETE/INSERT generation
+
 ### Creature
 **Implemented**:
 - Search
@@ -15,12 +21,6 @@ Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to un
 - Vendor tab
 - Trainer tab
 - Spawns tab
-- SQL UPDATE script generation
-- SQL FULL DELETE/INSERT generation
-
-**TODO**:
-- improve graphics
-- SQL DIFF DELETE/INSERT generation
 
 ### Quest
 Not yet implemented.
