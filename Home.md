@@ -7,12 +7,14 @@ Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to un
 ### Creature
 **Implemented**:
 - Search
-- Creature Template tab
-- Creature Equip Template tab
-- Creature Template Addon tab
-- Creature On Kill Reputation tab
+- Template tab
+- Equip Template tab
+- Template Addon tab
+- On Kill Reputation tab
 - All Loot tabs
-- Spawns
+- Vendor tab
+- Trainer tab
+- Spawns tab
 - SQL UPDATE script generation
 - SQL FULL DELETE/INSERT generation
 
