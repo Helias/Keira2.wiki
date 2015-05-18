@@ -11,6 +11,7 @@ Check our [Project Map](https://github.com/Helias/Keira2/wiki/Project-Map) to un
 - Creature Equip Template tab
 - Creature Template Addon tab
 - Creature On Kill Reputation tab
+- All Loot tabs
 - SQL UPDATE script generation
 - SQL FULL DELETE/INSERT generation
 
