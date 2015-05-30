@@ -18,11 +18,8 @@ There are 9 main **Views**:
 - Creature
 - Game Object
 - Item
-- SmartAI
-- Conditions
-- Other
 - Character
-- SQL
+- SmartAI
 
 Each **View** has its separate **Controller**, partial HTML files and contains a set of **Tabs**.
 
