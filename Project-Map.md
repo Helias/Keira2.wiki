@@ -2,12 +2,15 @@
 
 Keira2 is built using:
 - [Bootstrap](http://getbootstrap.com/) as main CSS framework
+- [Squel](https://hiddentao.github.io/squel/) as JavaScript library to build SQL queries
+- [HighlightJS](https://highlightjs.org/) as Syntax highlighting for the SQL code
 - [AngularJS](https://angularjs.org/) as main JavaScript framework
 - [angular-ui-bootstrap](https://angular-ui.github.io/bootstrap/) as AngularJS module (replacement of jQuery bootstrap)
 - [angular-ui-router](http://mattiash.github.io/angular-tablesort/) as AngularJS module
 - [angular-loading-bar](chieffancypants.github.io/angular-loading-bar/) as AngularJS module
 - [angular-tablesort](http://mattiash.github.io/angular-tablesort/) as AngularJS module
-- [Squel](https://hiddentao.github.io/squel/) as JavaScript library to build SQL queries
+- [angular-highlightjs](https://github.com/pc035860/angular-highlightjs) as AngularJS module to use highlight.js
+
 
 Keira2 retrieves all datas using the [TrinityCore RESTful JSON API](https://github.com/ShinDarth/TC-JSON-API).
 
